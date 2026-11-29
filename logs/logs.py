@@ -37,7 +37,8 @@ def show_win(winner:str):
     print(f"{winner.upper()} IS THE WINNER")
 
 def calc_show_winner(comp,player):
+    print(f"\nFinal score: You {player}| Computer {comp}")
     if comp > player:
-        print("COMPUTER IS THE WINNER")
+        print("COMPUTER IS THE WINNER!")
     else:
-        print("PLAYER IS THE WINNER")
+        print("YOU WIN!")
